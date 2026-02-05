@@ -3,7 +3,11 @@
     "allow": [
       "Bash(git init:*)",
       "Bash(git remote add:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nInitial commit: MarketHub e-commerce platform\n\nReact/Vite marketplace application with:\n- Firebase authentication and Firestore database\n- Product browsing with category filtering\n- Shopping cart functionality\n- Vendor dashboard and storefronts\n- User profiles and checkout flow\n- Tailwind CSS styling\n\nCo-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(git branch:*)",
+      "Bash(git push:*)",
+      "Bash(git restore:*)"
     ]
   }
 }

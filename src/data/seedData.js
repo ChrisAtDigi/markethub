@@ -89,8 +89,7 @@ export const listings = [
     price: 450,
     currency: 'ZAR',
     images: [
-      'https://images.unsplash.com/photo-1595408076683-5d0c284c0347?w=600',
-      'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600'
+      'https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?w=600'
     ],
     category: 'arts',
     inventory: 15,
@@ -171,7 +170,7 @@ export const listings = [
     price: 145,
     currency: 'ZAR',
     images: [
-      'https://images.unsplash.com/photo-1597633125097-5a9ae3d1a6d4?w=600'
+      'https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=600'
     ],
     category: 'fashion',
     inventory: 200,

@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { Store, Mail, Lock, User } from 'lucide-react'
+import { Store, Mail, Lock, User, UserCog } from 'lucide-react'
 import { useAuth } from '../context/AuthContext'
 import Button from '../components/common/Button'
 import Input from '../components/common/Input'
@@ -53,6 +53,11 @@ export default function Login() {
     }
   }
 
+  const handleGuestAdmin = () => {
+    toast.success('Welcome to the Admin Demo!')
+    navigate('/admin')
+  }
+
   return (
     <div className="min-h-[calc(100vh-4rem)] flex items-center justify-center py-12 px-4">
       <div className="w-full max-w-md">
@@ -72,11 +77,23 @@ export default function Login() {
           </p>
         </div>
 
+        {/* Guest Admin Demo Button */}
+        <button
+          onClick={handleGuestAdmin}
+          className="w-full flex items-center justify-center gap-3 px-4 py-4 mb-6 bg-gradient-to-r from-indigo-600 to-purple-600 text-white rounded-xl hover:from-indigo-700 hover:to-purple-700 transition-all shadow-lg"
+        >
+          <UserCog className="h-6 w-6" />
+          <div className="text-left">
+            <span className="font-semibold block">Sign in as Guest Admin</span>
+            <span className="text-sm text-indigo-200">Explore the admin dashboard demo</span>
+          </div>
+        </button>
+
         {/* Demo notice */}
         <div className="bg-blue-50 border border-blue-200 rounded-lg p-4 mb-6">
           <p className="text-blue-800 text-sm">
-            <strong>Demo Mode:</strong> Authentication requires a Firebase project.
-            Connect your Firebase config in <code>.env</code> to enable sign in.
+            <strong>Demo Mode:</strong> Use "Guest Admin" above to explore the backend.
+            For full authentication, connect Firebase config in <code>.env</code>.
           </p>
         </div>
 
